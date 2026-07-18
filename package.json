@@ -24,7 +24,7 @@
     "@tauri-apps/plugin-fs": "^2.5.1",
     "@types/react-window": "^1.8.8",
     "chart.js": "^4.4.1",
-    "date-fns": "^3.6.0",
+    "date-fns": "^4.4.0",
     "esbuild": "^0.25.12",
     "jspdf": "^4.2.1",
     "jspdf-autotable": "^5.0.8",
